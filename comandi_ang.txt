@@ -1,0 +1,51 @@
+ng new --no-standalone #va fatto nel terminale di nodejs nella cartella che ti interessa
+ng serve
+ng generate component componente0
+ng g c componente0 --no-standalone
+ng g c components/snack-bar --skip-tests=true --no-standalone
+ng add @angular/material
+npm i --save-dev @types/angular-local-storage
+npm install ngx-cookie-service --save
+non funzia  -> npm install @nguniversal/common@latest --save
+
+#creare directive rientrano gli ngFor ecc, utile per modificare 
+#il comportamento di un elemento html (passo sopra una img e cambia colore)
+ng g d directive/directive0  highlight
+
+#servizio dove vanno messo i dati che si vuole condividere
+ng g s services/auth
+
+#servizio che serve per l`autenticazione e il routing
+ng g g guard/auth
+ng g g guard/auth --functional=false --skip-tests
+
+// import { CanActivateFn } from '@angular/router';
+// import { AuthService } from '../services/auth.service';
+// import { Inject } from '@angular/core';
+
+// export const authGuard: CanActivateFn = (route, state) => {
+//   const auth = Inject(AuthService);
+//   if (auth.isLoggedIn()) {
+//     return true;
+//   } else {
+//     return false;
+//   }
+// };
+
+//localStorage.setItem('token', '123456');
+//const token = localStorage.getItem('token');
+
+siti usati
+https://stackoverflow.com/questions/77454741/why-doesnt-app-module-exist-in-angular-17
+https://blog.angular.io/introducing-angular-v17-4d7033312e4b#586d
+https://duckduckgo.com/?q=standalone+components+angular+vs+modules&atb=v414-1&iax=videos&ia=videos&iai=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dv1omt9uVpXk
+
+
+
+COMANDI NODE PER SERVER
+npm init -y
+
+npm install express body-parser 
+npm install bcryptjs cors jsonwebtoken https pg
+
+node apiServer.js

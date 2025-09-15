@@ -1,0 +1,60 @@
+
+<div class="centre">
+  <div *ngIf="names.length == 0" class="empty">
+    <p>Shopping-kart is empty</p>
+    <button mat-icon-button routerLink="/0000/home">
+      <mat-icon>home</mat-icon>
+    </button>
+  </div>
+
+  <div *ngIf="names.length > 0">
+    <div class="display">
+      <mat-card class="card" *ngFor="let name of names; let i = index">
+        <mat-card-header class="name">
+          <mat-card-title>{{name}}</mat-card-title>
+        </mat-card-header>
+        <img mat-card-image [src]="urlImg[i]" [alt]="name" class="image">
+        <mat-card-actions class="containerQuantity">
+          <div *ngFor="let q of quantity[i]; let size = index">
+            <div *ngIf="q>0;" class="quantity">
+              <div class="size">
+                <p class="centre" *ngIf="size==0">L</p>
+                <p class="centre" *ngIf="size==1">M</p>
+                <p class="centre" *ngIf="size==2">S</p>
+              </div>
+              <div class="increment"> 
+                <button mat-button matTooltip="remove item" matTooltipPosition="above"
+                  matTooltipHideDelay="100" class="centreButton" (click)="deleteItem(name,size)">
+                  <mat-icon class="iconColor">remove</mat-icon>
+                </button>
+                <mat-card class="counter">
+                  <mat-card-content>
+                    <p>{{q}}</p>
+                  </mat-card-content>
+                </mat-card>
+                <button mat-button matTooltip="add item" matTooltipPosition="above" matTooltipHideDelay="100"
+                  class="centreButton" (click)="addItem(name, size)">
+                  <mat-icon class="iconColor">add</mat-icon>
+                </button>
+              </div>
+              <div class="size">
+                <p class="centre">{{prices[i]}} $</p>
+              </div>
+            </div>
+          </div>
+
+        </mat-card-actions>
+      </mat-card>
+    </div>
+    <div class="payDelete">
+      <button mat-icon-button color="warn" (click)="deleteAllKart()" matTooltip="delete shopping-kart"
+        matTooltipPosition="above" matTooltipHideDelay="100">
+        <mat-icon>delete</mat-icon>
+      </button>
+      <button mat-button matTooltip="$" matTooltipPosition="above" matTooltipHideDelay="100" class="pay"
+        routerLink="/0000/pay">
+        <div>Check Out</div>
+      </button>
+    </div>
+  </div>
+</div>

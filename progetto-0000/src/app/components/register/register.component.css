@@ -1,0 +1,62 @@
+.inputFild {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 90vh; 
+    width: 85%; 
+    justify-content: center;
+    margin: auto;
+  }
+  
+  .inputNameSurname {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    width:80%;
+  }
+  
+  .inputNameSurname mat-form-field:not(:last-child) {
+    margin-right: 20px;
+  }
+  
+  
+  mat-form-field {
+    width:80%;
+    box-sizing: border-box;
+  }
+
+.buttonText{
+  color:black;
+}
+
+.divRadioButtons{
+  width: 386px;
+  background-color: rgba(255, 255, 255, 0.367);
+  backdrop-filter: blur(5px);
+  height: 65px;
+  border-radius: 25px;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.radioButtons{
+  color: wheat;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.enter:not(:disabled){
+  background-color: rgba(255, 255, 255, 0.742);
+  color: black;
+  transition: 500ms;
+}
+
+.enter:hover{
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+}

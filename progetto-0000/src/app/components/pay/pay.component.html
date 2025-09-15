@@ -1,0 +1,51 @@
+<div class="centre">
+<mat-vertical-stepper linear #stepper animationDuration="700" class="stepperForm">
+  <mat-step [stepControl]="firstFormGroup" [editable]="true">
+    <form [formGroup]="firstFormGroup" #pay1form="ngForm" class="whiteText">
+      <ng-template matStepLabel>Personal info</ng-template>
+      <div class = "inputNameSurname">
+        <mat-form-field>
+          <mat-label >Name</mat-label>
+          <input matInput formControlName="firstCtrl" [value]="name" placeholder="" name="name" ngModel required>
+        </mat-form-field>
+        <mat-form-field>
+          <mat-label>Surname</mat-label>
+          <input matInput formControlName="firstCtrl" [value]="surname" placeholder="" tex name="surname" ngModel required>
+        </mat-form-field>
+      </div>
+      <div class="emailFild">
+        <mat-form-field class="email">
+          <mat-label>Email</mat-label>
+          <input matInput formControlName="firstCtrl" type= "email" name="email"  placeholder="" ngModel required email>
+        </mat-form-field>
+      </div>
+      <div>
+        <button mat-button matStepperNext [disabled]="pay1form.invalid">Next</button>
+      </div>
+    </form>
+  </mat-step>
+  <mat-step [stepControl]="secondFormGroup" [editable]="true">
+    <form [formGroup]="secondFormGroup">
+      <ng-template matStepLabel>Address</ng-template>
+      <mat-form-field>
+        <mat-label>Address</mat-label>
+        <input matInput formControlName="secondCtrl" placeholder="Ex. 1 Main St, New York, NY"
+               required>
+      </mat-form-field>
+      <div>
+        <button mat-button matStepperNext>Next</button>
+      </div>
+    </form>
+  </mat-step>
+  <mat-step>
+    <ng-template matStepLabel>
+      <mat-icon>payments</mat-icon>
+    </ng-template>
+    <p>Your total is {{total}}$</p>
+    <div>
+      <button mat-button color="warn" (click)="stepper.reset()">Reset info</button>
+      <button mat-button (click)="pay()"  routerLink="/0000/home">Pay</button>
+    </div>
+  </mat-step>
+</mat-vertical-stepper>
+</div>

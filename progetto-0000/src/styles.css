@@ -1,0 +1,11 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@200..900&family=Share+Tech+Mono&display=swap');
+
+html, body { height: 100%; overflow-y: hidden;}
+body { 
+    margin: 0; 
+    font-family: "Share Tech Mono", monospace;
+    /* color: rgb(202 18 235 / 87%); */
+    /* font-family: Roboto, "Helvetica Neue", sans-serif;  */
+}
+

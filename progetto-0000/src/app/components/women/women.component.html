@@ -1,0 +1,54 @@
+
+<div class="back">
+    <div *ngIf="!showRouterOutlet()" class="page">
+        <div *ngFor="let type of types; let i = index">
+            <div *ngIf="i==0" class="sweat1">
+                <div *ngFor="let swat of sweat1; let t=index" class="element">
+                    <!-- <p class="text">{{swat}}</p> -->
+                    <img class="images" [src]="seeBack[t]? url+urls[t][0]:url+urls[t][1]" [alt]="swat"
+                        (mouseover)="seeBack[t]=true" (mouseout)="seeBack[t]=false" routerLink="idCloth"
+                        (click)="takeName(swat)">
+                    <div class="text">{{swat}}</div>
+                </div>
+            </div>
+            <div *ngIf="i==1" class="sweat2">
+                <div *ngFor="let swat of sweat2; let t=index" class="element">
+                    <img class="images" [src]="seeBack[t+3]? url+urls[t+3][0]:url+urls[t+3][1]" [alt]="swat"
+                        (mouseover)="seeBack[t+3]=true" (mouseout)="seeBack[t+3]=false" routerLink="idCloth"
+                        (click)="takeName(swat)">
+
+                    <div class="text">{{swat}}</div>
+                </div>
+            </div>
+            <div *ngIf="i==2" class="sweat3">
+                <div *ngFor="let swat of sweat3; let t=index" class="element">
+                    <img class="images" [src]="seeBack[t+6]? url+urls[t+6][0]:url+urls[t+6][1]" [alt]="swat"
+                        (mouseover)="seeBack[t+6]=true" (mouseout)="seeBack[t+6]=false" routerLink="idCloth"
+                        (click)="takeName(swat)">
+
+                    <div class="text">{{swat}}</div>
+                </div>
+            </div>
+            <div *ngIf="i==3" class="shirt1">
+                <div *ngFor="let swat of shirt1; let t=index" class="element">
+                    <img class="images" [src]="seeBack[t+9]? url+urls[t+9][0]:url+urls[t+9][1]" [alt]="swat"
+                        (mouseover)="seeBack[t+9]=true" (mouseout)="seeBack[t+9]=false" routerLink="idCloth"
+                        (click)="takeName(swat)">
+
+                    <div class="text">{{swat}}</div>
+                </div>
+            </div>
+            <div *ngIf="i==4" class="shirt2">
+                <div *ngFor="let swat of shirt2; let t=index" class="element">
+                    <img class="images" [src]="seeBack[t+11]? url+urls[t+11][0]:url+urls[t+11][1]" [alt]="swat"
+                        (mouseover)="seeBack[t+11]=true" (mouseout)="seeBack[t+11]=false" routerLink="idCloth"
+                        (click)="takeName(swat)">
+
+                    <div class="text">{{swat}}</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<app-cloth *ngIf="showRouterOutlet()" [nameSelectedCloth]="selectedCloth"></app-cloth>

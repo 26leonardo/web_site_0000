@@ -1,0 +1,48 @@
+
+
+.page{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: calc(auto - 200px);
+}
+
+.hats{
+    background-color: rgba(47, 21, 21, 0.35);
+    margin: 100px;
+    border-radius: 10px;
+    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.imageContainer{
+    width: 40%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px;
+}
+.images {
+    width: 75%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: transparent;
+    transition: 1000ms;
+}
+
+.images:hover~.text {
+    color: rgb(255, 255, 255);
+}

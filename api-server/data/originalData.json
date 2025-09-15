@@ -1,0 +1,214 @@
+{
+    "clothes": [
+      {
+        "name": "sweatshirt1color1",
+        "quantityL": 5,
+        "quantityM": 5,
+        "quantityS": 5,
+        "images": [
+          "img/sweatshirt1/color1"
+        ],
+        "price": 30
+      },
+      {
+        "name": "sweatshirt1color2",
+        "quantityL": 5,
+        "quantityM": 5,
+        "quantityS": 5,
+        "images": [
+          "img/sweatshirt1/color2"
+        ],
+        "price": 30
+      },
+      {
+        "name": "sweatshirt1color3",
+        "quantityL": 5,
+        "quantityM": 5,
+        "quantityS": 5,
+        "images": [
+          "img/sweatshirt1/color3"
+        ],
+        "price": 30
+      },
+      {
+        "name": "sweatshirt2color1",
+        "quantityL": 5,
+        "quantityM": 5,
+        "quantityS": 5,
+        "images": [
+          "img/sweatshirt2/color1"
+        ],
+        "price": 50
+      },
+      {
+        "name": "sweatshirt2color2",
+        "quantityL": 5,
+        "quantityM": 5,
+        "quantityS": 5,
+        "images": [
+          "img/sweatshirt2/color2"
+        ],
+        "price": 50
+      },
+      {
+        "name": "sweatshirt2color3",
+        "quantityL": 5,
+        "quantityM": 5,
+        "quantityS": 5,
+        "images": [
+          "img/sweatshirt2/color3"
+        ],
+        "price": 50
+      },
+      {
+        "name": "sweatshirt3color1",
+        "quantityL": 5,
+        "quantityM": 5,
+        "quantityS": 5,
+        "images": [
+          "img/sweatshirt3/color1"
+        ],
+        "price": 45
+      },
+      {
+        "name": "sweatshirt3color2",
+        "quantityL": 5,
+        "quantityM": 5,
+        "quantityS": 5,
+        "images": [
+          "img/sweatshirt3/color2"
+        ],
+        "price": 45
+      },
+      {
+        "name": "sweatshirt3color3",
+        "quantityL": 5,
+        "quantityM": 5,
+        "quantityS": 5,
+        "images": [
+          "img/sweatshirt3/color3"
+        ],
+        "price": 45
+      },
+      {
+        "name": "shirt1color1",
+        "quantityL": 5,
+        "quantityM": 5,
+        "quantityS": 5,
+        "images": [
+          "img/shirt1/color1"
+        ],
+        "price": 25
+      },
+      {
+        "name": "shirt1color2",
+        "quantityL": 5,
+        "quantityM": 5,
+        "quantityS": 5,
+        "images": [
+          "img/shirt1/color2"
+        ],
+        "price": 25
+      },
+      {
+        "name": "shirt2color1",
+        "quantityL": 5,
+        "quantityM": 5,
+        "quantityS": 5,
+        "images": [
+          "img/shirt2/color1"
+        ],
+        "price": 25
+      },
+      {
+        "name": "shirt2color2",
+        "quantityL": 5,
+        "quantityM": 5,
+        "quantityS": 5,
+        "images": [
+          "img/shirt2/color2"
+        ],
+        "price": 25
+      }
+    ],
+    "accessories": [
+      {
+        "name": "hat1color1",
+        "quantityL": 3,
+        "quantityM": 3,
+        "quantityS": 3,
+        "images": [
+          "img/hat/color1"
+        ],
+        "price": 20
+      },
+      {
+        "name": "hat1color2",
+        "quantityL": 3,
+        "quantityM": 3,
+        "quantityS": 3,
+        "images": [
+          "img/hat/color2"
+        ],
+        "price": 20
+      },
+      {
+        "name": "hat1color3",
+        "quantityL": 3,
+        "quantityM": 3,
+        "quantityS": 3,
+        "images": [
+          "img/hat/color3"
+        ],
+        "price": 20
+      },
+      {
+        "name": "hat1color4",
+        "quantityL": 3,
+        "quantityM": 3,
+        "quantityS": 3,
+        "images": [
+          "img/hat/color4"
+        ],
+        "price": 20
+      }
+    ],
+    "users": [
+      {
+        "name": "Admin",
+        "surname": "Admin",
+        "gender": "Male",
+        "email": "admin@admin.com",
+        "password": "$2a$10$Y4UEkrR6MD.1eZ8Vh7XbxOqSs9GbU2dxeuldCCNR23Nqt.HvGSL.W",
+        "cellular": "1234567890",
+        "country": "USA"
+      },
+      {
+        "name": "John",
+        "surname": "Doe",
+        "gender": "Male",
+        "email": "john.doe@example.com",
+        "password": "$2a$10$iH/B2cNVKRoG9.gRt6FoiOpqmS250phqNf5e9Jsx6sbG1Ap35LXtC",
+        "cellular": "0987654321",
+        "country": "USA"
+      },
+      {
+        "name": "Jane",
+        "surname": "Doe",
+        "gender": "Female",
+        "email": "jane.doe@example.com",
+        "password": "$2a$10$6K3IyBN4UNNN8UTFjyQSHebs2Lbvdy8smoGg51G4ojmQ4nXWg7Xha",
+        "cellular": "1122334455",
+        "country": "USA"
+      },
+      {
+        "name": "Alice",
+        "surname": "Smith",
+        "gender": "Female",
+        "email": "alice.smith@example.com",
+        "password": "$2a$10$d9zeTgnH1b.wxpF6NHc3n.Co0jCM9D1O0QKXFKjS3RVka79HFVa4a",
+        "cellular": "2233445566",
+        "country": "USA"
+      }
+    ]
+  }

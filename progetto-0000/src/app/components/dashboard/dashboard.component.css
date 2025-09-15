@@ -1,0 +1,106 @@
+.logo0000{
+    font-size: 24px; 
+} 
+
+.toolbar {
+    height: 64px;    
+    
+}
+
+
+.mat-sidenav-container{
+    height: 100%;
+}
+
+.rowBar{
+    background: rgb(19 19 19);
+    color: rgb(202 18 235 / 87%);
+}
+
+.treeNode{
+    background: rgb(19 19 19);
+    color: rgb(202 18 235 / 87%);
+    font-size:20px;
+}
+
+.tree{
+    background: rgb(19 19 19);
+}
+
+.treeElement{
+    color: rgb(202 18 235 / 87%);
+    font-size:20px;
+}
+
+
+.logout {
+    align-self: center;
+}
+
+.outlet{
+    height: 100%;
+}
+.conteiner {
+    height: calc(100% - 64px);
+    color: rgb(202 18 235 / 87%);
+    background-image: url("../../../assets/img/cloud.gif");
+    background-size: cover;
+    background-repeat: repeat-x;
+    background-position: center;
+}
+
+span {
+    color: rgb(202 18 235 / 87%);
+}
+
+div a {
+    color: rgb(202 18 235 / 87%);
+    font-size:16px;
+}
+/* .mdc-list-item__primary-text {
+    color: rgb(202 18 235 / 87%);
+} */
+/* .mdc-list-item__primary-text {
+    font-family: var(--mdc-list-list-item-label-text-font);
+    line-height: var(--mdc-list-list-item-label-text-line-height);
+    font-size: var(--mdc-list-list-item-label-text-size);
+    font-weight: var(--mdc-list-list-item-label-text-weight);
+    letter-spacing: var(--mdc-list-list-item-label-text-tracking);
+    color: blue;
+} */
+
+.mat-tree-node, .mat-nested-tree-node {
+    color: rgb(202 18 235 / 87%);
+}
+
+.listSpace {
+    display: flex;
+    justify-content: space-between;
+    height: 100%;
+    flex-flow: column;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.sideBar {
+    width: 20vh; /* relative size */
+    height: calc(100% - 64px); /* 100% of the viewport height minus the toolbar height */
+    color: #ca12ebde;
+    background: rgb(19 19 19);
+  }
+  
+@media (min-width: 1000px) { 
+    .sideBar {
+        width: 200px; /* fixed size */
+    }
+}
+
+.mat-sidenav-content {
+    display: flex;
+    justify-content: center;
+    margin: 0px;
+}
+  
+.spacer {
+    flex: 1 1 auto;
+}

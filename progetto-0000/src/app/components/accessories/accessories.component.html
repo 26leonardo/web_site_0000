@@ -1,0 +1,11 @@
+<div *ngIf="!showRouterOutlet()" class="page">
+    <div class="hats">
+        <div *ngFor="let name of names; let i = index" class="imageContainer">
+            <img class="images" [src]="seeBack[i]? url+urls[i][0]:url+urls[i][1]" [alt]="name" 
+            (mouseover)="seeBack[i]=true" (mouseout)="seeBack[i]=false" routerLink="idCloth"
+            (click)="takeName(name)">
+            <div class="text">{{name}}</div>
+        </div>
+    </div>
+</div>
+<app-cloth *ngIf="showRouterOutlet()" [nameSelectedCloth]="selectedCloth"></app-cloth>

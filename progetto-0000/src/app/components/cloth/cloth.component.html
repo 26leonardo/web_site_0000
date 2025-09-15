@@ -1,0 +1,38 @@
+
+<div class="back">
+    <div class="container">
+        <div class="imageButtons">
+            <div class="but">
+                <button mat-button [disabled]="indexImg > 0 ? false : true" (click)="indexImg=indexImg-1">
+                    <mat-icon>arrow_back_ios</mat-icon>
+                </button>
+            </div>
+            <div class="imgContainer">
+                <img *ngIf="images[0]" class="image" [src]="url+images[indexImg]" alt="selected cloth" />
+                <div class="price">
+                    {{price}}$
+                </div>
+            </div>
+            <div class="but"><button mat-button [disabled]="indexImg < images.length-1 ? false : true"
+                    (click)="indexImg = indexImg + 1">
+                    <mat-icon>arrow_forward_ios</mat-icon>
+                </button></div>
+        </div>
+        <div class="qunatitySize">
+            <div >
+                <div class="text">Size:</div>
+                <mat-radio-group class="butRadios" aria-label="Select an option" [(ngModel)]="size">
+                    <mat-radio-button value="L">Large</mat-radio-button>
+                    <mat-radio-button value="M">Medium</mat-radio-button>
+                    <mat-radio-button value="S">Small</mat-radio-button>
+                </mat-radio-group>
+            </div>
+            <div class="quantity">
+                <button mat-button matTooltip="add item" matTooltipPosition="above" matTooltipHideDelay="100"
+                  class="plusMinusButton" [disabled]="chekDisponibility() ? true : false" (click)="addToKart()">
+                  <div>Add to kart</div>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>

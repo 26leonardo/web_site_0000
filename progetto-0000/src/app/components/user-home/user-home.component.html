@@ -1,0 +1,25 @@
+
+<div class="page">
+    <div class="container">
+        <div class="nameSurname">
+            <div class="name">name = {{name}}</div>
+            <div class="surname">surname = {{surname}}</div>
+        </div>
+        <div class="email">
+            email = {{email}}
+        </div>
+        <div class="genderCountry">
+            <div class="gender">gender = {{gender}}</div>
+            <div class="country">Country = {{country}}</div>
+        </div>
+        <div *ngIf="cellular!=''" class="cellular">number = +39 {{cellular}}</div>
+
+    </div>
+    <div class="deletebutton">
+        <button matTooltip="!!DELETE ACCOUNT!!"
+        matTooltipPosition="below"
+        matTooltipHideDelay="100" (click)="openDialog()" color="warn" *ngIf="isLoggedIn()" class="deleIcon" mat-icon-button>
+            <mat-icon>delete</mat-icon></button>
+    </div>
+    <div *ngIf="notValidPassw" class="noPass">PASSWORD NOT VALID</div>
+</div>

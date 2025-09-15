@@ -1,0 +1,59 @@
+
+<form #registerform="ngForm" (ngSubmit)="onSubmit(registerform)">
+    <div class="inputFild">
+  
+      <label>Select one: </label>
+  <div class="divRadioButtons">
+      <mat-radio-group name = "gender" ngModel required class="radioButtons">
+        <mat-radio-button  value="Male">Male</mat-radio-button>
+        <mat-radio-button value="Female">Female</mat-radio-button>
+        <mat-radio-button value="Neutral">Prefer not to specify</mat-radio-button>
+      </mat-radio-group>
+  </div>    
+      <div class = "inputNameSurname">  
+        <mat-form-field>
+          <mat-label>Name</mat-label>
+          <input matInput placeholder="" type= "text" name="name" ngModel required>
+        </mat-form-field>
+  
+        <mat-form-field>
+          <mat-label>Surname</mat-label>
+          <input matInput placeholder="" type= "text" name="surname" ngModel required>
+        </mat-form-field>
+      </div>
+  
+      <mat-form-field>
+        <mat-label [ngStyle]="{'color': isAlredyRegister ? 'red' : 'inherit'}">{{isAlredyRegister? 'Email address is already in use':'Email'}}</mat-label>
+        <input matInput type= "email" name="email" (input)="OnInput($event)" ngModel required email>
+        <mat-error>
+          Please enter a valid email address
+        </mat-error>
+      </mat-form-field>
+  
+      <mat-form-field>
+        <input matInput placeholder="Enter your password" type="password" name="password" ngModel required>
+      </mat-form-field>
+      
+      <mat-form-field>
+        <mat-label>telephone number</mat-label>
+        <input matInput placeholder="+39 " name="cellular" ngModel>
+      </mat-form-field>
+      
+      <mat-form-field>
+      
+        <mat-select name="country" ngModel required>
+          <mat-option *ngFor="let Country of optionCountry" [value]="Country">{{Country}}</mat-option>
+        </mat-select>
+            
+        <mat-label><b>Country</b></mat-label>
+          
+      </mat-form-field>
+  
+      <button mat-raised-button type="submit" 
+      [disabled]="registerform.invalid" class="enter">
+      Register
+    </button>
+    </div>
+  </form>
+
+

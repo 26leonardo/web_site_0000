@@ -1,0 +1,63 @@
+.page{
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 90vw;
+    color: white;
+    font-size: 20px;
+}
+
+.container{
+    height: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 90%;
+    
+}
+
+.nameSurname,.email,.genderCountry,.cellular{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    margin: 20px;width: 100%;
+    height: 100%;
+}
+    
+.name, .gender{
+    margin-right: 20px;
+}
+
+.name, .surname,.cellular,.email,.gender,.country{
+    background-color: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    width: 90%;
+    height: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: 500ms;
+    
+}
+
+.name:hover, .surname:hover,.cellular:hover,.email:hover,.gender:hover,.country:hover{
+    color: rgba(0, 0, 0, 0.841);
+}
+
+.noPass{
+    height: 70px;
+    width: 270px;
+    color: red;
+    background-color: rgba(250, 128, 114, 0.625);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}

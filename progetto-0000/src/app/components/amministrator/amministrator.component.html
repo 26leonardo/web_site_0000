@@ -1,0 +1,202 @@
+<ng-template #popUpElement class="wrap">
+  <div class="formConatiner">
+    <form #registerform="ngForm" (ngSubmit)="onSubmit(registerform)">
+      <div class="inputFild">
+
+        <label class="textLabel">Select one: </label>
+        <div class="divRadioButtons">
+          <mat-radio-group name="type" ngModel required class="radioButtons">
+            <mat-radio-button value="clothes">cloth</mat-radio-button>
+            <mat-radio-button value="accessories">accessorie</mat-radio-button>
+          </mat-radio-group>
+        </div>
+        <div class="inputName">
+          <mat-form-field>
+            <mat-label class="inpudsitance" >ClothName</mat-label>
+            <input matInput placeholder="" type="text" name="name" ngModel required>
+          </mat-form-field>
+        </div>,
+        <div>
+          <mat-form-field >
+            <mat-label>Price</mat-label>
+            <input matInput  placeholder="" type="text" name="price" ngModel required>
+          </mat-form-field>
+        </div>
+        <button mat-raised-button type="submit" [disabled]="registerform.invalid" class="enter">
+          Aggiungi
+        </button>
+      </div>
+    </form>
+  </div>
+</ng-template>
+
+
+<div class="container">
+  <mat-accordion>
+    <mat-expansion-panel class="tableContainer">
+      <mat-expansion-panel-header>
+        <mat-panel-title>
+          Users data
+        </mat-panel-title>
+        <mat-panel-description>
+          tab
+        </mat-panel-description>
+      </mat-expansion-panel-header>
+      <div *ngIf="boolUserReq" class="mat-elevation-z8">
+        <table mat-table [dataSource]="dataSourceUsers" matSort>
+      
+          <!-- Name Column -->
+          <ng-container matColumnDef="name">
+            <th mat-header-cell *matHeaderCellDef> name </th>
+            <td mat-cell *matCellDef="let element"> {{element.name}} </td>
+          </ng-container>
+      
+          <!-- surname Column -->
+          <ng-container matColumnDef="surname">
+            <th mat-header-cell *matHeaderCellDef> surname </th>
+            <td mat-cell *matCellDef="let element"> {{element.surname}} </td>
+          </ng-container>
+      
+          <!-- gender Column -->
+          <ng-container matColumnDef="gender">
+            <th mat-header-cell *matHeaderCellDef> gender </th>
+            <td mat-cell *matCellDef="let element"> {{element.gender}} </td>
+          </ng-container>
+      
+          <!-- email Column -->
+          <ng-container matColumnDef="email">
+            <th mat-header-cell *matHeaderCellDef> email </th>
+            <td mat-cell *matCellDef="let element"> {{element.email}} </td>
+          </ng-container>
+      
+          <!-- cellular Column -->
+          <ng-container matColumnDef="cellular">
+            <th mat-header-cell *matHeaderCellDef> cellular </th>
+            <td mat-cell *matCellDef="let element"> {{element.cellular}} </td>
+          </ng-container>
+      
+          <!-- country Column -->
+          <ng-container matColumnDef="country">
+            <th mat-header-cell *matHeaderCellDef> country </th>
+            <td mat-cell *matCellDef="let element"> {{element.country}} </td>
+          </ng-container>
+      
+          <!-- delete Column -->
+          <ng-container matColumnDef="delete">
+            <th mat-header-cell *matHeaderCellDef> delete </th>
+            <td mat-cell *matCellDef="let element">
+              <button mat-icon-button color="warn" (click)="deleteUser(element)">
+                <mat-icon>delete</mat-icon>
+              </button>
+            </td>
+          </ng-container>
+      
+          <tr mat-header-row *matHeaderRowDef="displayedColumnsUsers"></tr>
+          <tr mat-row *matRowDef="let element; columns: displayedColumnsUsers;"></tr>
+        </table>
+        <mat-paginator #paginator1 [pageSizeOptions]="[1, 3, 15, 25, 100]"></mat-paginator>
+      </div>
+      <div class="buttonContainer">
+      <button class="updatebutton" (click)="onClickUser()">Update Data</button>
+      </div>
+    </mat-expansion-panel>
+  </mat-accordion>
+  <mat-accordion>
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-panel-title>
+          Storage
+        </mat-panel-title>
+        <mat-panel-description>
+          Name, quantity, price
+        </mat-panel-description>
+      </mat-expansion-panel-header>
+      <div>to set different quantity write a number and end it whit $</div>
+      <div *ngIf="boolUserStorage" class="mat-elevation-z8">
+        <table mat-table [dataSource]="dataSourceStorage" matSort>
+          <ng-container matColumnDef="name">
+            <th mat-header-cell *matHeaderCellDef> name </th>
+            <td mat-cell *matCellDef="let element"> {{element.name}} </td>
+          </ng-container>
+  
+          <!-- quantityL Column -->
+          <ng-container matColumnDef="quantityL">
+            <th mat-header-cell *matHeaderCellDef> quantityL </th>
+            <td mat-cell *matCellDef="let element"> <input class="inpuTable" (input)="onInput($event,'quantityL',element.name)"  [value]="element.quantityL"></td>
+          </ng-container>
+  
+          <!-- quantityM Column -->
+          <ng-container matColumnDef="quantityM">
+            <th mat-header-cell *matHeaderCellDef> quantityM </th>
+            <td mat-cell *matCellDef="let element"><input class="inpuTable" (input)="onInput($event,'quantityM',element.name)" [value]="element.quantityM"> </td>
+          </ng-container>
+  
+          <!-- quantityS Column -->
+          <ng-container matColumnDef="quantityS">
+            <th mat-header-cell *matHeaderCellDef> quantityS </th>
+            <td mat-cell *matCellDef="let element"> <input class="inpuTable" (input)="onInput($event,'quantityS',element.name)" [value]="element.quantityS"></td>
+          </ng-container>
+  
+          <!-- price Column -->
+          <ng-container matColumnDef="price">
+            <th mat-header-cell *matHeaderCellDef> price </th>
+            <td mat-cell *matCellDef="let element"> {{element.price}} </td>
+          </ng-container>
+  
+          <tr mat-header-row *matHeaderRowDef="displayedColumnsStorage"></tr>
+          <tr mat-row *matRowDef="let row; columns: displayedColumnsStorage;"></tr>
+        </table>
+        <mat-paginator #paginator2 [pageSizeOptions]="[5, 15, 30, 101]"></mat-paginator>
+      </div>
+      <div class="buttonContainer">
+        <button (click)="onClickStorage()" class="updatebutton">Update Data</button>
+        <button (click)="openDialog()" class="updatebutton">add a product</button>
+      </div>
+    </mat-expansion-panel>
+  </mat-accordion>
+  <mat-accordion>
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-panel-title>
+          Orders
+        </mat-panel-title>
+        <mat-panel-description>
+          Spent Items Data
+        </mat-panel-description>
+      </mat-expansion-panel-header>
+      <div *ngIf="boolUserOrders" class="mat-elevation-z8">
+        <table mat-table [dataSource]="dataSourceOrders" matSort>
+          <ng-container matColumnDef="email">
+            <th mat-header-cell *matHeaderCellDef> email </th>
+            <td mat-cell *matCellDef="let element"> {{element.email}} </td>
+          </ng-container>
+  
+      
+          <ng-container matColumnDef="spent">
+            <th mat-header-cell *matHeaderCellDef> spent </th>
+            <td mat-cell *matCellDef="let element"> {{element.spent}} </td>
+          </ng-container>
+  
+
+          <ng-container matColumnDef="data">
+            <th mat-header-cell *matHeaderCellDef> data </th>
+            <td mat-cell *matCellDef="let element"> {{element.data}} </td>
+          </ng-container>
+  
+          <ng-container matColumnDef="items">
+            <th mat-header-cell *matHeaderCellDef> items </th>
+            <td mat-cell *matCellDef="let element"><div *ngFor="let item of element.items">{{item}} </div></td>
+          </ng-container>
+  
+          <tr mat-header-row *matHeaderRowDef="displayedColumnsOrders"></tr>
+          <tr mat-row *matRowDef="let row; columns: displayedColumnsOrders;"></tr>
+        </table>
+        <mat-paginator #paginator3 [pageSizeOptions]="[5, 15, 30, 101]"></mat-paginator>
+      </div>
+      <div class="buttonContainer">
+        <button (click)="onClickOrders()" class="updatebutton">Update Data</button>
+      </div>
+    </mat-expansion-panel>
+  </mat-accordion>
+
+</div>

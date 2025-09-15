@@ -1,0 +1,26 @@
+<div class="salvezza">
+<form  #loginform="ngForm" (ngSubmit)="onSubmit(loginform)" class="formClass">
+  <div class="inputField">
+    <h1>Login</h1>
+    <mat-form-field class="email">
+      <mat-label [ngStyle]="{'color': errorAccess ? 'red' : 'inherit'}">Email</mat-label>
+      <input matInput type= "email" (input)="OnInput($event)"
+      placeholder="Enter your email"  name="email" ngModel required email>
+      <mat-error>Please enter a valid email address
+      </mat-error>
+    </mat-form-field>
+
+    <mat-form-field>
+      <mat-label [ngStyle]="{'color': errorAccess ? 'red' : 'inherit'}">Password</mat-label>
+      <input matInput placeholder="Enter your password" (input)="OnInput($event)" type="password" name="password" ngModel required>
+    </mat-form-field>
+
+    <button mat-raised-button type="submit" [disabled]="loginform.invalid" 
+     (onclick)="mandaDatiAccesso()" class="enter" color="">Enter</button>
+    <div class="register" routerLink="/0000/register">
+      <a>Register</a>
+    </div>
+    
+  </div>
+</form>
+</div>

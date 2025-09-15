@@ -1,0 +1,64 @@
+
+.container  {
+  width: 90vw;
+  height: 90vh;
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+}
+
+.inpuTable{
+  width: 20px;
+}
+
+mat-accordion {
+  padding: 20px;
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+}
+
+.tableContainer{
+  overflow-x: auto;
+  width: 100%;
+}
+
+.updatebutton{
+  height: 45px;
+  margin-top: 20px;
+  color: black;
+  background-color: rgba(0, 0, 0, 0.051);
+  border: 1px;
+}
+.buttonContainer{
+  display: flex;
+  flex-flow: column;
+  justify-content: center;}
+
+.inputFild{
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.wrap{
+  display: flex;
+  flex-flow: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.formConatiner{
+  height: 50vh;
+  width: 40vw;
+  background-color: rgba(255, 255, 255, 0.24);
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.divRadioButtons,.textLabel{
+  margin: 15px;
+}
